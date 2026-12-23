@@ -6,4 +6,6 @@ Self-hosted everything. **Obsidian** syncs across my devices, dashboards tell me
 
 Currently doing developer things. Allegedly.
 
+![Space shooter game playing through my GitHub contribution graph](game.gif)
+
 I do and say what the fk I wanna say when I wanna say it.
