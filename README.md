@@ -1,5 +1,5 @@
-Backend developer. Infrastructure & DevOps.
+# I build fast, local-first software.
 
-I build the part nobody sees: the backend, the servers it runs on, and the path from commit to production. When it works, you don't notice it. That's the point.
+I'm an independent developer based in Central Europe, building desktop apps, web tools, and open-source software. I care most about tools that run fast, stay local-first, and don't get in your way.
 
 ![Space shooter game playing through my GitHub contribution graph](game.gif)
